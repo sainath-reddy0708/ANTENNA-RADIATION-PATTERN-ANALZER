@@ -1,0 +1,57 @@
+
+====================================
+ ANTENNA RADIATION PATTERN ANALYZER
+====================================
+
+Select Antenna Type:
+1. Half-Wave Dipole
+2. Short Dipole
+
+Enter your choice: 1
+Enter starting angle (degrees): 0
+Enter ending angle (degrees): 180
+Enter angular step size (degrees): 15
+
+========================================
+ ANTENNA RADIATION PATTERN ANALYZER
+========================================
+
+Angle (deg)    Normalized Power    Power (dB)
+-----------------------------------------------
+0.00           0.000000            -120.00
+15.00          0.011770            -19.29
+30.00          0.133975            -8.73
+45.00          0.400000            -3.98
+60.00          0.666667            -1.76
+75.00          0.898891            -0.46
+90.00          1.000000             0.00
+105.00         0.898891            -0.46
+120.00         0.666667            -1.76
+135.00         0.400000            -3.98
+150.00         0.133975            -8.73
+165.00         0.011770            -19.29
+180.00         0.000000            -120.00
+-----------------------------------------------
+
+Maximum Radiation Power : 1.000000
+Maximum Radiation Angle : 90.00 degrees
+Half Power Beamwidth    : 75.00 degrees
+
+Analysis completed successfully.
+
+Corrected sample output values
+Angle	                            Normalized power	                                Power (dB)
+0°	                                0.000000	                                       -120.00
+15°	                                0.042725	                                       -13.69
+30°	                                0.174552                                         -7.58
+45°	                                0.394300	                                       -4.04
+60°	                                0.666667	                                       -1.76
+75°	                                0.904193	                                       -0.44
+90°	                                1.000000	                                        0.00
+105°	                              0.904193	                                       -0.44
+120°	                              0.666667	                                       -1.76
+135°                                0.394300	                                       -4.04
+150°	                              0.174552	                                       -7.58
+165°	                              0.042725	                                       -13.69
+180°	                              0.000000	                                       -120.00
+The calculated HPBW is approximately 78.36°. 
