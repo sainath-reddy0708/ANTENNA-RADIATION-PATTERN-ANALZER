@@ -1,0 +1,14 @@
+ANTENNA ANALYZER TEST SUITE
+===========================
+
+Test 1 PASSED: Short dipole maximum.
+Test 2 PASSED: Short dipole null.
+Test 3 PASSED: Half-wave maximum.
+Test 4 PASSED: Valid configuration.
+Test 5 PASSED: Invalid input detected.
+Test 6 PASSED: Pattern analysis.
+
+===========================
+Passed Tests: 6
+Failed Tests: 0
+===========================
